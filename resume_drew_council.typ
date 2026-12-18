@@ -27,14 +27,21 @@
 )
 
 #spaced-section[
-== Experience
+  == Experience
 ]
+
+#work(
+  title: "Senior Software Engineer",
+  company: "Sheer Health",
+  location: "New York, NY",
+  dates: dates-helper(start-date: "Aug 2026", end-date: "Present"),
+)
 
 #work(
   title: "Senior Software Engineer",
   company: "Dirac, Inc.",
   location: "New York, NY",
-  dates: dates-helper(start-date: "Nov 2024", end-date: "Present"),
+  dates: dates-helper(start-date: "Nov 2024", end-date: "Aug 2026"),
 )
 - #prefix[Led implementation of a Rust-based in-browser 3D CAD viewer] that transforms complex spatial backend data into responsive, interactive visualizations for manufacturing operations.
 - #prefix[Built GPU-accelerated assembly sequencing and path-planning algorithms] with custom OpenCL kernels, accelerating core automation workflows by over 10,000x and saving over \$100,000 annually.
@@ -65,7 +72,7 @@
 - Earned 1st in Propulsion System, 3rd in Sensor optimization in 2021; 1st in technical report in 2021 and 2022.
 
 #spaced-section[
-== Projects
+  == Projects
 ]
 
 #project(
@@ -92,15 +99,8 @@
 - Used Verilog to implement a MIPS-like pipelined processor to process serial input and generate VGA graphics.
 - Implemented a head-to-head typing arcade game including display and keyboard drivers on an FPGA.
 
-#project(
-  name: "Room Availability Detection System",
-  role: "Duke Engineering First Year Design",
-  dates: dates-helper(start-date: "Sep 2020", end-date: "May 2021"),
-)
-- Used a Raspberry Pi and Python to analyze and error correct PIR sensor data and detect a person's presence.
-- Communicated this sensor data over a custom web API to publish room status and use statistics to a website.
 #spaced-section[
-== Education
+  == Education
 ]
 
 #edu(
@@ -114,7 +114,7 @@
 - Completed classes in Data Structures/Algorithms, Computer Architecture, Networking, and Robotics.
 
 #spaced-section[
-== Skills
+  == Skills
 ]
 
 Go, Python, Rust, C, C++, TypeScript, OpenCL, Nushell, DuckDB, PostgreSQL, Linux, NixOS, Docker, Git, Bash, Grafana, AWS
